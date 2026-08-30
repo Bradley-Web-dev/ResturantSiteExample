@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Restaurant Business — Modern Dining in Austin, TX</title>
+<meta name="description" content="Your Restaurant Business is a modern Austin restaurant serving wood-fired mains, seasonal plates, and craft cocktails. View our menu and reserve a table. (Demo website — not a real business.)">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Demo banner -->
+<div class="demo-banner" role="note">
+  This is a demonstration website built to showcase web design work. It is not a real restaurant.
+</div>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="site-header" id="site-header">
+  <div class="nav-wrap">
+    <a href="#home" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="15" cy="15" r="14" stroke="currentColor" stroke-width="1"/>
+          <path d="M15 8v14M11 8v5a2 2 0 0 0 2 2h4M20 8c-2 0-3 2-3 5s1 4 0 9" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="brand-name">Your Restaurant Business</span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#reservations" class="nav-link">Reservations</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="#reservations" class="btn btn-gold nav-cta">Reserve a Table</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-media">
+    <img src="https://images.unsplash.com/photo-1631615535272-1106aa1b3854?auto=format&fit=crop&w=1920&q=80"
+         alt="Warm, dimly lit dining room at Your Restaurant Business with hanging pendant lights over set tables"
+         loading="eager">
+    <div class="hero-overlay" aria-hidden="true"></div>
+  </div>
+  <div class="hero-content">
+    <p class="eyebrow">Modern Dining in Austin</p>
+    <h1 class="hero-title">Good Food.<br>Great Moments.</h1>
+    <p class="hero-desc">Your Restaurant Business brings modern, flavorful plates to a warm and inviting Austin dining room — fresh ingredients, wood-fired mains, and a menu built for sharing good moments.</p>
+    <div class="hero-actions">
+      <a href="#menu" class="btn btn-gold">Explore Our Menu</a>
+      <a href="#reservations" class="btn btn-outline">Reserve a Table</a>
+    </div>
+    <div class="hero-stats" aria-label="Demo ratings">
+      <span><strong>4.9</strong> ★ <em>demo rating</em></span>
+      <span class="dot" aria-hidden="true">•</span>
+      <span><strong>69+</strong> <em>demo reviews</em></span>
+      <span class="dot" aria-hidden="true">•</span>
+      <span>Austin, Texas</span>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+    <span></span>
+  </a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="about-wrap">
+    <div class="about-media reveal">
+      <img src="https://images.unsplash.com/photo-1670819917685-f1040e76b9b7?auto=format&fit=crop&w=1200&q=80"
+           alt="Warm wood-toned dining room interior with tables set for service">
+      <span class="about-media-frame" aria-hidden="true"></span>
+    </div>
+    <div class="about-copy reveal">
+      <p class="eyebrow">About the House</p>
+      <h2>Made for Good Food &amp; Great Company</h2>
+      <p>Your Restaurant Business is built around a simple idea: fresh ingredients, thoughtfully prepared, served in a room that feels like your favorite corner of the city. Our kitchen leans on live-fire cooking and Austin-inspired flavor — Hill Country produce, wood smoke, citrus, and herbs — plated with a light, modern touch.</p>
+      <p>Whether you're stopping in for a quick bite at the bar or settling in for a full evening, the goal is the same: good food, unhurried, in good company.</p>
+      <ul class="about-stats">
+        <li><strong>4.9 ★</strong><span>Demo Rating</span></li>
+        <li><strong>69+</strong><span>Demo Reviews</span></li>
+        <li><strong>Austin, TX</strong><span>Est. Neighborhood Favorite</span></li>
+      </ul>
+      <p class="about-note">Ratings and reviews shown are demonstration content for this sample design, not verified figures.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="menu-section" id="menu">
+  <div class="section-head reveal">
+    <p class="eyebrow eyebrow-light">The Menu</p>
+    <h2>A Menu Worth Lingering Over</h2>
+    <p class="section-sub">Seasonal, Austin-inspired plates — fictional menu for demonstration purposes.</p>
+  </div>
+
+  <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+    <button class="menu-tab is-active" role="tab" aria-selected="true" aria-controls="panel-starters" id="tab-starters" data-category="starters">Starters</button>
+    <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-mains" id="tab-mains" data-category="mains">Mains</button>
+    <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-desserts" id="tab-desserts" data-category="desserts">Desserts</button>
+    <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-drinks" id="tab-drinks" data-category="drinks">Drinks</button>
+  </div>
+
+  <div class="menu-panels reveal">
+
+    <div class="menu-panel is-active" id="panel-starters" role="tabpanel" aria-labelledby="tab-starters" data-panel="starters">
+      <ul class="menu-list">
+        <li class="menu-item">
+          <div class="menu-item-head">
+            <h3>Crispy Cornbread Fritters <span class="tag">V</span></h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">$11</span>
+          </div>
+          <p class="menu-item-desc">Honey-butter drizzle, chili flake, flaky salt</p>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-head">
+            <h3>Blistered Shishito Peppers <span class="tag">VG · GF</span></h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">$10</span>
+          </div>
+          <p class="menu-item-desc">Charred lemon, flaky sea salt</p>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-head">
+            <h3>Smoked Trout Toast</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">$14</span>
+          </div>
+          <p class="menu-item-desc">Whipped ricotta, pickled shallot, rye crostini</p>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-head">
+            <h3>Hill Country Queso Fundido <span class="tag">GF option</span></h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">$13</span>
+          </div>
+          <p class="menu-item-desc">Roasted poblano, chorizo, warm flour tortillas</p>
+        </li>
+      </ul>
+    </div>
+
+    <div class="menu-panel" id="panel-mains" role="tabpanel" aria-labelledby="tab-mains" data-panel="mains" hidden>
+      <ul class="menu-list">
+        <li class="menu-item">
+          <div class="menu-item-head">
+            <h3>Wood-Fired Ribeye <span class="tag tag-gold">Chef's Pick</span> <span class="tag">GF</span></h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">$34</span>
+          </div>
+          <p class="menu-item-desc">Rosemary butter, roasted fingerlings, charred broccolini</p>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-head">
+            <h3>Citrus-Glazed Salmon <span class="tag">GF</span></h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">$27</span>
+          </div>
+          <p class="menu-item-desc">Farro pilaf, charred asparagus, herb oil</p>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-head">
+            <h3>Braised Short Rib Pappardelle</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">$25</span>
+          </div>
+          <p class="menu-item-desc">Slow-braised beef, parmesan, fresh herbs</p>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-head">
+            <h3>Roasted Half Chicken <span class="tag">GF</span></h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">$23</span>
+          </div>
+          <p class="menu-item-desc">Smoked paprika jus, garlic mash, seasonal greens</p>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-head">
+            <h3>Charred Cauliflower Steak <span class="tag">VG · GF · N</span></h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">$21</span>
+          </div>
+          <p class="menu-item-desc">Romesco, toasted almonds, microgreens</p>
+        </li>
+      </ul>
+    </div>
+
+    <div class="menu-panel" id="panel-desserts" role="tabpanel" aria-labelledby="tab-desserts" data-panel="desserts" hidden>
+      <ul class="menu-list">
+        <li class="menu-item">
+          <div class="menu-item-head">
+            <h3>Warm Pecan Tart <span class="tag">N</span></h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">$10</span>
+          </div>
+          <p class="menu-item-desc">Bourbon caramel, vanilla bean ice cream</p>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-head">
+            <h3>Dark Chocolate Torte <span class="tag">GF</span></h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">$11</span>
+          </div>
+          <p class="menu-item-desc">Espresso crema, sea salt</p>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-head">
+            <h3>Buttermilk Panna Cotta <span class="tag">GF</span></h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">$9</span>
+          </div>
+          <p class="menu-item-desc">Seasonal berry compote</p>
+        </li>
+      </ul>
+    </div>
+
+    <div class="menu-panel" id="panel-drinks" role="tabpanel" aria-labelledby="tab-drinks" data-panel="drinks" hidden>
+      <ul class="menu-list">
+        <li class="menu-item">
+          <div class="menu-item-head">
+            <h3>Texas Peach Old Fashioned</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">$14</span>
+          </div>
+          <p class="menu-item-desc">Bourbon, peach, aromatic bitters</p>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-head">
+            <h3>Herb Garden Spritz</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">$13</span>
+          </div>
+          <p class="menu-item-desc">Gin, elderflower, rosemary, soda</p>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-head">
+            <h3>House Red or White Wine</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">$12</span>
+          </div>
+          <p class="menu-item-desc">Rotating seasonal selection — ask your server</p>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-head">
+            <h3>Sparkling Hibiscus Lemonade</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">$6</span>
+          </div>
+          <p class="menu-item-desc">Fresh hibiscus, lemon, soda — non-alcoholic</p>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ FEATURED DISHES ============ -->
+<section class="featured" id="featured">
+  <div class="section-head reveal">
+    <p class="eyebrow">Signature Plates</p>
+    <h2>From the Kitchen</h2>
+  </div>
+  <div class="featured-grid">
+    <article class="featured-card reveal">
+      <div class="featured-media">
+        <img src="https://images.unsplash.com/photo-1706650616334-97875fae8521?auto=format&fit=crop&w=900&q=80" alt="Wood-fired ribeye steak plated with asparagus, served with a glass of red wine" loading="lazy">
+        <span class="badge">Chef's Pick</span>
+      </div>
+      <div class="featured-info">
+        <div class="featured-title-row">
+          <h3>Wood-Fired Ribeye</h3>
+          <span class="price">$34</span>
+        </div>
+        <p>Rosemary butter, roasted fingerlings, charred broccolini</p>
+      </div>
+    </article>
+
+    <article class="featured-card reveal">
+      <div class="featured-media">
+        <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=900&q=80" alt="Grilled citrus-glazed salmon fillet plated with vegetables" loading="lazy">
+        <span class="badge">Popular</span>
+      </div>
+      <div class="featured-info">
+        <div class="featured-title-row">
+          <h3>Citrus-Glazed Salmon</h3>
+          <span class="price">$27</span>
+        </div>
+        <p>Farro pilaf, charred asparagus, herb oil</p>
+      </div>
+    </article>
+
+    <article class="featured-card reveal">
+      <div class="featured-media">
+        <img src="https://images.unsplash.com/photo-1680405229153-a753d043c4ec?auto=format&fit=crop&w=900&q=80" alt="Braised short rib pappardelle pasta plated with fresh herbs" loading="lazy">
+        <span class="badge">Popular</span>
+      </div>
+      <div class="featured-info">
+        <div class="featured-title-row">
+          <h3>Braised Short Rib Pappardelle</h3>
+          <span class="price">$25</span>
+        </div>
+        <p>Slow-braised beef, parmesan, fresh herbs</p>
+      </div>
+    </article>
+
+    <article class="featured-card reveal">
+      <div class="featured-media">
+        <img src="https://images.unsplash.com/photo-1476887334197-56adbf254e1a?auto=format&fit=crop&w=900&q=80" alt="Slice of warm pecan tart plated for dessert" loading="lazy">
+        <span class="badge">Chef's Pick</span>
+      </div>
+      <div class="featured-info">
+        <div class="featured-title-row">
+          <h3>Warm Pecan Tart</h3>
+          <span class="price">$10</span>
+        </div>
+        <p>Bourbon caramel, vanilla bean ice cream</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="section-head reveal">
+    <p class="eyebrow eyebrow-light">Around the Room</p>
+    <h2>A Look Inside</h2>
+  </div>
+  <div class="gallery-grid reveal">
+    <button class="gallery-item" data-index="0" aria-label="View larger image: Dining room interior">
+      <img src="https://images.unsplash.com/photo-1667388968964-4aa652df0a9b?auto=format&fit=crop&w=1000&q=80" alt="Wide view of the restaurant dining room with tables and chairs" loading="lazy">
+    </button>
+    <button class="gallery-item" data-index="1" aria-label="View larger image: Set dining table">
+      <img src="https://images.unsplash.com/photo-1613274554329-70f997f5789f?auto=format&fit=crop&w=1000&q=80" alt="A dining table set with white and brown place settings" loading="lazy">
+    </button>
+    <button class="gallery-item" data-index="2" aria-label="View larger image: Warm dining atmosphere">
+      <img src="https://images.unsplash.com/photo-1602232037779-30b01ac3c457?auto=format&fit=crop&w=1000&q=80" alt="Warm wooden dining table and chairs in the restaurant" loading="lazy">
+    </button>
+    <button class="gallery-item" data-index="3" aria-label="View larger image: Chef plating a dish">
+      <img src="https://images.unsplash.com/photo-1750943082452-c714763f73b2?auto=format&fit=crop&w=1000&q=80" alt="A chef carefully finishing a plated dish in the kitchen" loading="lazy">
+    </button>
+    <button class="gallery-item" data-index="4" aria-label="View larger image: Plated entree">
+      <img src="https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?auto=format&fit=crop&w=1000&q=80" alt="Grilled meat entree plated on a dark ceramic plate" loading="lazy">
+    </button>
+    <button class="gallery-item" data-index="5" aria-label="View larger image: Craft cocktail">
+      <img src="https://images.unsplash.com/photo-1587223962930-cb7f31384c19?auto=format&fit=crop&w=1000&q=80" alt="A craft cocktail with an orange hue served in a glass" loading="lazy">
+    </button>
+    <button class="gallery-item" data-index="6" aria-label="View larger image: Rustic plated dish">
+      <img src="https://images.unsplash.com/photo-1601356616077-695728ae17cb?auto=format&fit=crop&w=1000&q=80" alt="Grilled entree with vegetables on a wooden serving tray" loading="lazy">
+    </button>
+    <button class="gallery-item" data-index="7" aria-label="View larger image: Plated dish detail">
+      <img src="https://images.unsplash.com/photo-1603073163308-9654c3fb70b5?auto=format&fit=crop&w=1000&q=80" alt="Close-up of a cooked dish on a white ceramic plate" loading="lazy">
+    </button>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image viewer" hidden>
+  <button class="lightbox-close" id="lightbox-close" aria-label="Close image viewer">
+    <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M2 2l18 18M20 2L2 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </button>
+  <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">
+    <svg width="16" height="26" viewBox="0 0 16 26" fill="none"><path d="M14 2L3 13l11 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <figure class="lightbox-figure">
+    <img id="lightbox-img" src="" alt="">
+    <figcaption id="lightbox-counter" aria-live="polite"></figcaption>
+  </figure>
+  <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">
+    <svg width="16" height="26" viewBox="0 0 16 26" fill="none"><path d="M2 2l11 11L2 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+</div>
+
+<!-- ============ RESERVATIONS ============ -->
+<section class="reservations" id="reservations">
+  <div class="reservations-wrap">
+    <div class="reservations-copy reveal">
+      <p class="eyebrow">Book a Table</p>
+      <h2>Reserve Your Table</h2>
+      <p>Tell us when you'd like to visit and we'll do our best to have a table ready. For parties of 8 or more, please call the restaurant directly.</p>
+      <p class="reservations-note">This is a demo website — the form below does not submit real data anywhere.</p>
+    </div>
+
+    <form class="reservation-form reveal" id="reservation-form" novalidate>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="res-name">Full Name</label>
+          <input type="text" id="res-name" name="name" autocomplete="name" required>
+          <span class="field-error" id="err-name" role="alert"></span>
+        </div>
+        <div class="form-field">
+          <label for="res-email">Email</label>
+          <input type="email" id="res-email" name="email" autocomplete="email" required>
+          <span class="field-error" id="err-email" role="alert"></span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="res-phone">Phone Number</label>
+          <input type="tel" id="res-phone" name="phone" autocomplete="tel" required>
+          <span class="field-error" id="err-phone" role="alert"></span>
+        </div>
+        <div class="form-field">
+          <label for="res-guests">Number of Guests</label>
+          <select id="res-guests" name="guests" required>
+            <option value="">Select guests</option>
+            <option>1</option><option>2</option><option>3</option><option>4</option>
+            <option>5</option><option>6</option><option>7</option><option>8+ (please call)</option>
+          </select>
+          <span class="field-error" id="err-guests" role="alert"></span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="res-date">Date</label>
+          <input type="date" id="res-date" name="date" required>
+          <span class="field-error" id="err-date" role="alert"></span>
+        </div>
+        <div class="form-field">
+          <label for="res-time">Time</label>
+          <input type="time" id="res-time" name="time" required>
+          <span class="field-error" id="err-time" role="alert"></span>
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label for="res-notes">Special Requests <span class="optional">(optional)</span></label>
+        <textarea id="res-notes" name="notes" rows="3"></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-gold btn-block">Request Reservation</button>
+
+      <p class="form-success" id="form-success" role="status" aria-live="polite" hidden>
+        Thanks! Your reservation request has been received. This is a demo website, so no booking has actually been submitted.
+      </p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="contact-wrap">
+    <div class="contact-info reveal">
+      <p class="eyebrow">Visit Us</p>
+      <h2>Your Restaurant Business</h2>
+      <ul class="contact-list">
+        <li>
+          <span class="contact-label">Address</span>
+          <span>Austin, Texas, USA</span>
+        </li>
+        <li>
+          <span class="contact-label">Phone</span>
+          <a href="tel:+123456789">+1 23456789</a>
+        </li>
+        <li>
+          <span class="contact-label">Email</span>
+          <a href="mailto:YourRestaurant@gmail.com">YourRestaurant@gmail.com</a>
+        </li>
+      </ul>
+
+      <h3 class="hours-heading">Hours <span class="optional">(demo hours)</span></h3>
+      <ul class="hours-list">
+        <li><span>Monday – Thursday</span><span>11:00 AM – 9:00 PM</span></li>
+        <li><span>Friday – Saturday</span><span>11:00 AM – 10:00 PM</span></li>
+        <li><span>Sunday</span><span>12:00 PM – 8:00 PM</span></li>
+      </ul>
+    </div>
+
+    <div class="contact-map reveal" role="img" aria-label="Stylized map placeholder showing a pin over Austin, Texas">
+      <svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg" class="map-svg" aria-hidden="true">
+        <rect width="400" height="320" fill="#211d19"/>
+        <g stroke="#3b342c" stroke-width="1">
+          <path d="M0 60H400M0 130H400M0 200H400M0 270H400"/>
+          <path d="M60 0V320M140 0V320M220 0V320M300 0V320M380 0V320"/>
+        </g>
+        <path d="M-20 90 L420 140" stroke="#4a4136" stroke-width="6"/>
+        <path d="M40 -20 L280 340" stroke="#4a4136" stroke-width="6"/>
+        <circle cx="200" cy="150" r="9" fill="#C9A44C"/>
+        <path d="M200 150c0-22 34-22 34 0 0 20-34 46-34 46s-34-26-34-46c0-22 34-22 34 0z" fill="none" stroke="#C9A44C" stroke-width="2.5" transform="translate(0,-34)"/>
+      </svg>
+      <span class="map-caption">Map shown is a stylized placeholder, not a real business location.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-wrap">
+    <div class="footer-brand">
+      <span class="brand-name">Your Restaurant Business</span>
+      <p>Modern, Austin-inspired plates served in a warm and welcoming dining room. Demo website for design portfolio purposes.</p>
+      <div class="footer-social" aria-label="Social media (demo links)">
+        <a href="#" aria-label="Instagram (demo link)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="Facebook (demo link)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M15 8h2V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V9a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></a>
+        <a href="#" aria-label="Yelp (demo link)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v6M12 17h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reservations">Reservations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li>Austin, Texas, USA</li>
+        <li><a href="tel:+123456789">+1 23456789</a></li>
+        <li><a href="mailto:YourRestaurant@gmail.com">YourRestaurant@gmail.com</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Hours</h4>
+      <ul>
+        <li>Mon–Thu: 11am – 9pm</li>
+        <li>Fri–Sat: 11am – 10pm</li>
+        <li>Sun: 12pm – 8pm</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Your Restaurant Business. All rights reserved.</p>
+    <p class="footer-demo-note">Demonstration website — business, menu, and reviews are fictional.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
