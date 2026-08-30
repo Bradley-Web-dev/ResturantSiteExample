@@ -303,9 +303,9 @@ p { margin: 0 0 1em; color: var(--ink-soft); }
   gap: 0.7em;
   flex-wrap: wrap;
 }
-.hero-stats strong { color: var(--gold); }
+.hero-stats strong { color: var(--white); }
 .hero-stats em { font-style: normal; opacity: 0.75; }
-.hero-stats .dot { color: var(--gold); opacity: 0.6; }
+.hero-stats .dot { color: var(--white); opacity: 0.6; }
 
 .scroll-cue {
   position: absolute;
