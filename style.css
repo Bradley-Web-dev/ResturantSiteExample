@@ -912,3 +912,7 @@ p { margin: 0 0 1em; color: var(--ink-soft); }
   .footer-wrap { grid-template-columns: 1fr; }
   .footer-brand { grid-column: span 1; }
 }
+
+.hero-title {
+  color: #fff !important;
+}
